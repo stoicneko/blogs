@@ -2,87 +2,17 @@
 import PageLayout from '@/layouts/CommonPage.astro'
 import SocialLinks from '@/components/connect/SocialLinks.astro'
 
-// 各平台账号与链接。增删平台直接增删数组项即可。
-// `icon` 用主题内置图标名（telegram / instagram / discord / x / weibo /
-// bilibili / zhihu / tiktok / reddit / youtube / email …）；
-// 小红书没有内置图标，固定写 'xiaohongshu'（自定义 logo）。
-// 省略 `link` 的项（如 Discord）会变成「点击复制 handle」，因为这类用户名没有公开主页 URL。
 const socials = [
   {
-    // 两个小红书账号堆叠展示：默认叠在一起，鼠标悬停 / 键盘聚焦时展开
-    stack: [
-      {
-        platform: '小红书',
-        handle: '主号',
-        link: 'https://www.xiaohongshu.com/user/profile/63b3fe700000000026013353',
-        icon: 'xiaohongshu' as const
-      },
-      {
-        platform: '小红书',
-        handle: '小号',
-        link: 'https://www.xiaohongshu.com/user/profile/2616983685',
-        icon: 'xiaohongshu' as const
-      }
-    ]
-  },
-  {
-    platform: 'Weibo',
-    handle: '@stoicneko',
-    link: 'https://www.weibo.com/u/7846341964',
-    icon: 'weibo' as const
-  },
-  {
-    platform: 'Bilibili',
-    handle: 'stoicneko',
-    link: 'https://space.bilibili.com/2126639743',
-    icon: 'bilibili' as const
-  },
-  {
-    platform: 'Instagram',
-    handle: '@stoicneko',
-    link: 'https://instagram.com/stoicneko',
-    icon: 'instagram' as const
-  },
-  {
-    platform: 'X',
-    handle: '@stoicneko',
-    link: 'https://x.com/stoicneko',
-    icon: 'x' as const
-  },
-  {
-    platform: 'Telegram',
-    handle: '@stoicneko',
-    link: 'https://t.me/stoicneko',
-    icon: 'telegram' as const
-  },
-  {
-    platform: 'Discord',
-    handle: 'stoicneko',
-    link: 'https://discord.com/users/stoicneko',
-    icon: 'discord' as const
-  },
-  {
-    platform: 'QQ',
-    handle: '2799592627',
-    link: 'https://wpa.qq.com/msgrd?v=3&uin=2799592627&site=qq&menu=yes',
-    icon: 'qq' as const
-  },
-  {
-    platform: 'GitHub',
-    handle: 'stoicneko',
-    link: 'https://github.com/stoicneko',
-    icon: 'github' as const
-  },
-  {
-    platform: 'NetEase Music',
-    handle: 'stoicneko',
-    link: 'https://y.music.163.com/m/user?id=8622803534',
-    icon: 'netease' as const
+    platform: 'Email',
+    handle: 'stoicneko@gmail.com',
+    link: 'mailto:stoicneko@gmail.com',
+    icon: 'email' as const
   }
 ]
 ---
 
 <PageLayout title='Connect'>
-  <p>在这些平台上都能找到我，欢迎来打个招呼 👋</p>
+  <p>欢迎通过邮件联系交流。</p>
   <SocialLinks links={socials} />
 </PageLayout>

@@ -1,33 +1,23 @@
 ---
-import { Button, Spoiler, Timeline } from 'astro-pure/user'
+import { Timeline } from 'astro-pure/user'
 import PageLayout from '@/layouts/CommonPage.astro'
 import ToolSection from '@/components/about/ToolSection.astro'
 
 const headings = [
-  { depth: 2, slug: 'hobbies', text: 'Hobbies' },
   { depth: 2, slug: 'tools', text: 'Tools' },
-  { depth: 2, slug: 'social-networks', text: 'Social Networks' },
+  { depth: 2, slug: 'contact', text: 'Contact' },
   { depth: 2, slug: 'about-blog', text: 'About Blog' }
 ]
 ---
 
 <PageLayout title='About' {headings} comment>
-  {/* TODO: 在这里写你的自我介绍 */}
-  <p>这里写一句话介绍你自己。</p>
   <p>
-    Motto: Stay hungry, Stay foolish. <Spoiler>这里可以藏一句悄悄话。</Spoiler>
+    信息安全专业本科在读，关注 Linux 系统、容器化与 Kubernetes 基础设施运维，偏向通过脚本与轻量工具解决日常排障与巡检中的重复问题。
   </p>
-
-  {/* hobbies */}
-  <h2 id='hobbies'>Hobbies</h2>
-  <ul>
-    <li>爱好一</li>
-    <li>爱好二</li>
-  </ul>
 
   {/* tools */}
   <h2 id='tools'>Tools</h2>
-  <p>Current support tools as follow:</p>
+  <p>日常工作与学习使用的工具环境：</p>
   <ToolSection
     class='mb-5'
     title='Productivity'
@@ -101,10 +91,11 @@ const headings = [
     ]}
   />
 
-  {/* social-networks */}
-  <h2 id='social-networks'>Social Networks</h2>
-  <p>我的社交媒体与联系方式都整理在 Connect 页面，欢迎来打个招呼。</p>
-  <Button title='查看全部联系方式' class='w-fit' href='/connect' variant='ahead' />
+  {/* contact */}
+  <h2 id='contact'>Contact</h2>
+  <p>
+    欢迎通过邮件联系交流技术问题：<a href='mailto:stoicneko@gmail.com'>stoicneko@gmail.com</a>
+  </p>
 
   {/* about-blog */}
   <h2 id='about-blog'>About Blog</h2>

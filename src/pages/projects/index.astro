@@ -1,37 +1,28 @@
 ---
-import { Button, Icon } from 'astro-pure/user'
 import PageLayout from '@/layouts/CommonPage.astro'
 import ProjectSection from '@/components/projects/ProjectSection.astro'
 
-const headings = [
-  { depth: 2, slug: 'programs', text: 'Programs' },
-  { depth: 2, slug: 'learnings', text: 'Learnings' },
-  { depth: 2, slug: 'others', text: 'Others' }
-]
+const headings = [{ depth: 2, slug: 'ops-tools', text: '运维与自动化工具' }]
 ---
 
 <PageLayout title='Projects' {headings} view>
-  {/* TODO: 在这里介绍你的项目 */}
-  <p>这里列出我做过的一些项目。</p>
-  <Button title='Get in touch' class='w-fit' href='/connect'>
-    <Icon class='size-5' name='receive-money' slot='before' />
-  </Button>
+  <p>围绕日常运维排障与巡检痛点开发的轻量工具集。</p>
 
-  <h2 id='programs'>Programs</h2>
-  {/* TODO: 替换为你自己的项目；links type 支持 github / site / doc / release 等 */}
+  <h2 id='ops-tools'>运维与自动化工具</h2>
   <ProjectSection
     projects={[
       {
-        name: '🚧 项目占位',
-        description: '在 src/pages/projects/index.astro 里填写你的项目',
+        name: 'K8s 与 GPU 算力监控及 AI 辅助排障工具链',
+        description:
+          '基于 Python + SSH 的免 Agent 多节点 GPU 监控与台账统计；封装 Kubernetes API 与 Function Calling 实现终端自然语言排障，内置只读/变更权限隔离、--dry-run 预检与二次确认风控。',
+        links: []
+      },
+      {
+        name: 'Linux 与 Kubernetes 自动化巡检及诊断工具集',
+        description:
+          '基于 Go (client-go) 的 K8s 集群一键诊断 CLI（支持表格与 JSON 输出）与 Shell + SSH 分布式 Linux 并发巡检脚本，沉淀高频排障标准，将多节点日常巡检压缩至分钟级。',
         links: []
       }
     ]}
   />
-
-  <h2 id='learnings'>Learnings</h2>
-  <ProjectSection class='my-2' projects={[]} />
-
-  <h2 id='others'>Others</h2>
-  <ProjectSection projects={[]} />
 </PageLayout>

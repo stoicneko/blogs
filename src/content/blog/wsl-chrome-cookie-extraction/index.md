@@ -5,6 +5,7 @@ description: '想用 boss-cli 在终端刷 BOSS直聘职位，结果踩了一连
 tags:
   - tech
 language: '中文'
+draft: true
 ---
 
 # 在 WSL 中提取 Chrome Cookie：从 PyPI 撞名到 App-Bound Encryption
